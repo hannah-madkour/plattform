@@ -1,0 +1,70 @@
+body {
+  background-color: #d3d4c0;
+  display: flex;
+  justify-content: center;
+}
+.div1 {
+  background-color: #0a2847e3;
+  color: rgb(227, 231, 235);
+  margin: 60px;
+  padding: 60px;
+  border-radius: 15px;
+  box-shadow: 4px 4px 5px #637b94e3;
+}
+h2 {
+  font-size: 25px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.btn1 {
+  margin: auto;
+  width: 40vw;
+  height: 7vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 10px;
+  font-size: 17px;
+}
+.btn1:hover {
+  color: #0a2847e3;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  font-weight: 500;
+}
+#answer {
+  padding: 10px;
+  font-size: medium;
+  width: 35vw;
+  border-radius: 10px;
+}
+#checkAnswer {
+  margin: auto;
+  width: 40vw;
+  height: 5vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 10px;
+  font-size: 17px;
+  margin-top: 10px;
+}
+#checkAnswer:hover {
+  font-weight: 500;
+  color: #0a2847e3;
+  font-weight: 600;
+}
+#resultAnswer {
+  font-size: 20px;
+}
+#nextQuestion {
+  margin: auto;
+  width: 40vw;
+  height: 5vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 10px;
+  font-size: 17px;
+  margin-top: 10px;
+}
+#nextQuestion:hover {
+  font-weight: 500;
+  color: #0a2847e3;
+  font-weight: 600;
+}
+#timerMessage {
+  font-size: 20px;
+}

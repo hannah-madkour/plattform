@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="div1">
+      <h2>Random Question</h2>
+      <button onclick="startQuestion()" class="btn1">Start Questions</button
+      ><br />
+      <p id="result"></p>
+      <br />
+      <input type="text" id="answer" placeholder="answer" /><br />
+      <button onclick="checkAnswer()" id="checkAnswer">check answer</button
+      ><br />
+      <p id="resultAnswer"></p>
+      <br />
+      <button onclick="nextQuestion()" id="nextQuestion">Next question</button>
+      <p>Time Left: <span id="timer">10</span></p>
+      <p id="timerMessage"></p>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
